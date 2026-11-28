@@ -2626,5 +2626,32 @@
     "source": "Hacker News",
     "link": "https://sessiongraph.ai/",
     "importance": 4
+  },
+  {
+    "date": "2026-11-28T19:07:50+01:00",
+    "mode": "evening",
+    "short_id": "699839fb38",
+    "title": "Modèles GGUF malveillants sur Hugging Face touchent 2400 utilisateurs",
+    "source": "Hacker News",
+    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+    "importance": 5
+  },
+  {
+    "date": "2026-11-28T19:07:50+01:00",
+    "mode": "evening",
+    "short_id": "e9d4642a1f",
+    "title": "Les illustrations AI par code surpassent les modèles d'images dédiés",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "importance": 4
+  },
+  {
+    "date": "2026-11-28T19:07:50+01:00",
+    "mode": "evening",
+    "short_id": "7c875fdd77",
+    "title": "OpenAI contre-attaque Apple pour pression illégale sur fournisseurs",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+    "importance": 4
   }
 ]
