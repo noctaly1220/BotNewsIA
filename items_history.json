@@ -2680,5 +2680,14 @@
     "source": "Hacker News",
     "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
     "importance": 3
+  },
+  {
+    "date": "2026-11-29T19:07:38+01:00",
+    "mode": "evening",
+    "short_id": "3289ff63ea",
+    "title": "Des agents IA s'attaquent au problème P = NP en public",
+    "source": "Hacker News",
+    "link": "https://pequalnp.com/pnp",
+    "importance": 4
   }
 ]
