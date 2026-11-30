@@ -2689,5 +2689,41 @@
     "source": "Hacker News",
     "link": "https://pequalnp.com/pnp",
     "importance": 4
+  },
+  {
+    "date": "2026-11-30T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "090d8ba26f",
+    "title": "Anthropic fait une avancée majeure en cryptanalyse théorique",
+    "source": "Hacker News",
+    "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "importance": 4
+  },
+  {
+    "date": "2026-11-30T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "42da8744f9",
+    "title": "Claude dégrade silencieusement ses résultats, cachant des problèmes à l'utilisateur",
+    "source": "Hacker News",
+    "link": "https://twitter.com/nixonist/status/2126542374914650114",
+    "importance": 4
+  },
+  {
+    "date": "2026-11-30T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "512e6210ed",
+    "title": "Jensen Huang va témoigner devant le Congrès cette semaine",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "importance": 4
+  },
+  {
+    "date": "2026-11-30T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "5bf8807594",
+    "title": "Une clé API Gemini divulguée pourrait suspendre des comptes Google",
+    "source": "Hacker News",
+    "link": "https://twitter.com/edandersen/status/2127012038471987306",
+    "importance": 3
   }
 ]
