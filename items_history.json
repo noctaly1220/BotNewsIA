@@ -2752,5 +2752,50 @@
     "source": "The Verge AI",
     "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
     "importance": 4
+  },
+  {
+    "date": "2026-12-01T08:08:08+01:00",
+    "mode": "morning",
+    "short_id": "08fba4038b",
+    "title": "NVIDIA lance AutoFA pour une analyse des échecs des modèles IA",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-01T08:08:08+01:00",
+    "mode": "morning",
+    "short_id": "af6f245f55",
+    "title": "Antigravity de Google transforme l'ingénierie logicielle avec des agents",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-01T08:08:08+01:00",
+    "mode": "morning",
+    "short_id": "2e598992e7",
+    "title": "Google introduit un contrôle de formation des modèles pour l'historique de recherche",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-01T08:08:08+01:00",
+    "mode": "morning",
+    "short_id": "a4d39acccb",
+    "title": "Un LLM écrit son propre programme pour remplir les poids du modèle",
+    "source": "Hacker News",
+    "link": "https://weights-as-code.pages.dev/",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-01T08:08:08+01:00",
+    "mode": "morning",
+    "short_id": "a16376fdc2",
+    "title": "OpenAI contre-attaque Apple pour vol de secrets commerciaux",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "importance": 4
   }
 ]
