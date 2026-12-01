@@ -2797,5 +2797,32 @@
     "source": "The Verge AI",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
     "importance": 4
+  },
+  {
+    "date": "2026-12-01T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "0578a492dd",
+    "title": "OpenAI et AWS renforcent leur partenariat pour la cybersécurité",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-01T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "a65a484546",
+    "title": "CellGemma : prédire les réponses cellulaires pour la recherche sur le cancer",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-01T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "8a3a6b050a",
+    "title": "Google Antigravity : curation de données scientifiques et vérification des citations",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "importance": 4
   }
 ]
