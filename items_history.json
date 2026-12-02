@@ -2824,5 +2824,50 @@
     "source": "Google DeepMind",
     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
     "importance": 4
+  },
+  {
+    "date": "2026-12-02T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "4429878c78",
+    "title": "DR Tulu 2 : Un agent de recherche ouvert performant",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-02T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "167cc12286",
+    "title": "CUGA : Amélioration des performances par la configuration",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-02T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "12da4fca64",
+    "title": "OpenAI et Anthropic : Moins de tricherie dans les tests",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-02T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "5bdab5e98c",
+    "title": "Bel : Assistant de chat sur données chiffrées",
+    "source": "Hacker News",
+    "link": "https://bel.belfortlabs.com/",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-02T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "31b76658de",
+    "title": "OpenAI résout un mystère historique",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+    "importance": 4
   }
 ]
