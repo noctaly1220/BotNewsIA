@@ -2869,5 +2869,32 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
     "importance": 4
+  },
+  {
+    "date": "2026-12-02T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "37d9db1832",
+    "title": "Ora lève 75 millions $ pour optimiser le web pour les agents IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-02T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "b63be8ae13",
+    "title": "MolmoWeb 2 améliore les agents visuels avec apprentissage par renforcement",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-02T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "02aec8b53a",
+    "title": "Dots de ChatGPT disponibles mondialement, agissant comme assistants proactifs",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "importance": 4
   }
 ]
