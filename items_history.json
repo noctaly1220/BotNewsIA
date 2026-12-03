@@ -2896,5 +2896,50 @@
     "source": "OpenAI",
     "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "importance": 4
+  },
+  {
+    "date": "2026-12-03T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "1e64b36b86",
+    "title": "OpenAI et Salesforce intègrent ChatGPT dans les workflows Salesforce",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-03T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "b29cd02dde",
+    "title": "La demande pour l'intelligence avancée a triplé",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-03T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "b0b0d8a03e",
+    "title": "Momentic développe des tests logiciels adaptatifs",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/momentic",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-03T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "d0f803352d",
+    "title": "OpenAI déploie l'agent Dots pour ChatGPT Plus",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-03T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "9c24255ea8",
+    "title": "AWS rend Claude d'Anthropic disponible sur site",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+    "importance": 4
   }
 ]
