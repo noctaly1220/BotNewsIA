@@ -2941,5 +2941,32 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
     "importance": 4
+  },
+  {
+    "date": "2026-12-03T18:05:33+01:00",
+    "mode": "evening",
+    "short_id": "4cb875fa8c",
+    "title": "Intuit et OpenAI lancent NightFalcon pour sécuriser les workflows complexes",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-03T18:05:33+01:00",
+    "mode": "evening",
+    "short_id": "c86dc9c84c",
+    "title": "Molmo 3 améliore la compréhension 3D dans les modèles vision-langage",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-03T18:05:33+01:00",
+    "mode": "evening",
+    "short_id": "cbe7fe7c43",
+    "title": "VisionPsy2 propose des modèles légers pour exécuter des VLM sur appareils mobiles",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "importance": 4
   }
 ]
