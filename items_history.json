@@ -2968,5 +2968,50 @@
     "source": "Hugging Face Blog",
     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "importance": 4
+  },
+  {
+    "date": "2026-12-04T08:08:02+01:00",
+    "mode": "morning",
+    "short_id": "5eca8860ea",
+    "title": "Lancement de Qwen4-35B-A3B, un modèle multimodal avancé",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/qwen4",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-04T08:08:02+01:00",
+    "mode": "morning",
+    "short_id": "4346a676d6",
+    "title": "Nouvelles instructions en cours de conversation dans l'API Gemini",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-04T08:08:02+01:00",
+    "mode": "morning",
+    "short_id": "945434b71e",
+    "title": "OpenAI présente trois méthodes pour mesurer l'alignement des modèles",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-04T08:08:02+01:00",
+    "mode": "morning",
+    "short_id": "ba70fe8a3d",
+    "title": "Chute des prix du Bitcoin après des avertissements sur la cryptographie AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-04T08:08:02+01:00",
+    "mode": "morning",
+    "short_id": "dc589743ac",
+    "title": "Appel urgent à adopter des normes de cryptographie avancées par des géants de la tech",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "importance": 4
   }
 ]
