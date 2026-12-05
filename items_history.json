@@ -3040,5 +3040,50 @@
     "source": "The Verge AI",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
     "importance": 4
+  },
+  {
+    "date": "2026-12-05T08:07:59+01:00",
+    "mode": "morning",
+    "short_id": "7dd96501f2",
+    "title": "OpenAI fournit des outils IA aux fonctionnaires californiens",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-05T08:07:59+01:00",
+    "mode": "morning",
+    "short_id": "d5586bff1a",
+    "title": "Sierra utilise Codex pour réduire le temps de travail de 3 mois à 2 jours",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-05T08:07:59+01:00",
+    "mode": "morning",
+    "short_id": "650adfef36",
+    "title": "Des évaluateurs indépendants critiquent OpenAI pour un accès insuffisant",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-05T08:07:59+01:00",
+    "mode": "morning",
+    "short_id": "259ab2eb05",
+    "title": "Claude propose une gestion financière personnelle",
+    "source": "Hacker News",
+    "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-05T08:07:59+01:00",
+    "mode": "morning",
+    "short_id": "0c179031d1",
+    "title": "Claude toujours vulnérable à d'anciens exploits de jailbreak",
+    "source": "Hacker News",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "importance": 3
   }
 ]
