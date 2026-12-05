@@ -3085,5 +3085,23 @@
     "source": "Hacker News",
     "link": "https://spectrum.ieee.org/anthropic-ipo-security",
     "importance": 3
+  },
+  {
+    "date": "2026-12-05T19:07:51+01:00",
+    "mode": "evening",
+    "short_id": "4f74d0be62",
+    "title": "OpenAI et Anthropic signalent des faiblesses en cryptographie",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-05T19:07:51+01:00",
+    "mode": "evening",
+    "short_id": "4153339251",
+    "title": "Mistral Vibe : l'agent de codage pour projets complexes",
+    "source": "Hacker News",
+    "link": "https://mistral.ai/products/vibe",
+    "importance": 4
   }
 ]
