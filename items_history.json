@@ -3148,5 +3148,32 @@
     "source": "Hacker News",
     "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
     "importance": 3
+  },
+  {
+    "date": "2026-12-06T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "4a2e475935",
+    "title": "Pangram admet que son détecteur IA n'est pas infaillible",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-06T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "37a15557d7",
+    "title": "YouTube demonétise la musique générée par IA",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-06T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "bca1cbf989",
+    "title": "Datasette Agent : un assistant IA pour SQLite",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+    "importance": 4
   }
 ]
