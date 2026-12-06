@@ -3103,5 +3103,50 @@
     "source": "Hacker News",
     "link": "https://mistral.ai/products/vibe",
     "importance": 4
+  },
+  {
+    "date": "2026-12-06T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "4dc1b7a8c0",
+    "title": "Anthropic et OpenAI signalent des faiblesses en cryptographie",
+    "source": "Anthropic",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-06T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "a1f1ba2501",
+    "title": "YouTube exclut la musique IA des revenus d'abonnement",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-06T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "09824f1167",
+    "title": "Datasette-llm 0.2a0 facilite l'utilisation des commandes LLM",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-06T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "dcdb472b11",
+    "title": "Un drone de 100$ contrôlé par Claude",
+    "source": "Hacker News",
+    "link": "https://oleksgorpynich.com/blog/claude-drone",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-06T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "274e613128",
+    "title": "Une LLM peut utiliser les représentations d'une autre",
+    "source": "Hacker News",
+    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "importance": 3
   }
 ]
