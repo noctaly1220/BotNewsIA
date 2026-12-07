@@ -3175,5 +3175,41 @@
     "source": "Simon Willison",
     "link": "https://simonwillison.net/2026/Dec/5/datasette-agent",
     "importance": 4
+  },
+  {
+    "date": "2026-12-07T08:07:42+01:00",
+    "mode": "morning",
+    "short_id": "2d5f451276",
+    "title": "Apple envisage un App Store pour agents IA avec Siri",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-07T08:07:42+01:00",
+    "mode": "morning",
+    "short_id": "a589910bee",
+    "title": "Un réseau honeypot LLM a enregistré 426,832 requêtes en quatre semaines",
+    "source": "Hacker News",
+    "link": "https://vectoral.com/blog/llm-honeypot-network",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-07T08:07:42+01:00",
+    "mode": "morning",
+    "short_id": "28c43d2154",
+    "title": "Comment éviter les défauts d'interface utilisateur LLM",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-07T08:07:42+01:00",
+    "mode": "morning",
+    "short_id": "ada9c56cad",
+    "title": "Anything ferme son constructeur d'applications IA après un an",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+    "importance": 3
   }
 ]
