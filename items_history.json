@@ -3211,5 +3211,32 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
     "importance": 3
+  },
+  {
+    "date": "2026-12-07T19:07:59+01:00",
+    "mode": "evening",
+    "short_id": "d468867579",
+    "title": "Des adaptateurs pour modèles open-weight chez Hugging Face",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/harness-adapters-for-all",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-07T19:07:59+01:00",
+    "mode": "evening",
+    "short_id": "82cf5b1445",
+    "title": "OpenAI demande le rejet des poursuites après une fusillade scolaire",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-07T19:07:59+01:00",
+    "mode": "evening",
+    "short_id": "89f3919085",
+    "title": "Le scientifique en chef d'OpenAI appelle à un ralentissement de l'IA",
+    "source": "MIT Technology Review AI",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+    "importance": 4
   }
 ]
