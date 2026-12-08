@@ -3238,5 +3238,50 @@
     "source": "MIT Technology Review AI",
     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
     "importance": 4
+  },
+  {
+    "date": "2026-12-08T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "f3ce020785",
+    "title": "OpenAI, Nvidia et Microsoft lancent des standards pour agents IA",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-08T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "7945d83fb1",
+    "title": "Un nouvel outil LLM CLI avec raisonnement et intégration OpenAI",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/7/llm",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-08T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "6a8fb3d375",
+    "title": "Cohere Transcribe 2 : une app web pour transcription audio en direct",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-08T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "6459b2c09a",
+    "title": "Instinct et DoorDash s'associent pour des livraisons automatisées",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-08T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "cc0676b033",
+    "title": "Participez à l'Intensive d'Évaluation IA de Google et Kaggle",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "importance": 3
   }
 ]
