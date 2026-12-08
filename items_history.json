@@ -3283,5 +3283,32 @@
     "source": "Google AI Blog",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
     "importance": 3
+  },
+  {
+    "date": "2026-12-08T18:45:56+01:00",
+    "mode": "evening",
+    "short_id": "9d9823e93f",
+    "title": "Millennium renforce son accès aux modèles OpenAI",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-08T18:45:56+01:00",
+    "mode": "evening",
+    "short_id": "d8b919d25b",
+    "title": "Nano Banana 3 : contrôle créatif précis pour vos images",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-08T18:45:56+01:00",
+    "mode": "evening",
+    "short_id": "7d54199e00",
+    "title": "Bites lève 6 millions pour révolutionner la commande alimentaire",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+    "importance": 4
   }
 ]
