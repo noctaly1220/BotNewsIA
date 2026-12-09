@@ -3310,5 +3310,50 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
     "importance": 4
+  },
+  {
+    "date": "2026-12-09T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "4816f202c8",
+    "title": "SPECTER3 : nouveaux modèles d'embeddings pour la recherche scientifique",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/allenai/specter3",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-09T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "68e237af4f",
+    "title": "Earshot : transcription vocale en temps réel sur votre appareil",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/8/earshot",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-09T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "1f4933641a",
+    "title": "Anthropic interdit Claude pour la recherche sur la cryptographie",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-09T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "972c10c1a4",
+    "title": "Concept lève 18M$ pour former des agents IA comme collègues",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-09T08:07:58+01:00",
+    "mode": "morning",
+    "short_id": "c6287c7bb6",
+    "title": "Microsoft appelle à des lois sur l'IA pour éviter la perte de contrôle",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+    "importance": 4
   }
 ]
