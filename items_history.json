@@ -3355,5 +3355,32 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
     "importance": 4
+  },
+  {
+    "date": "2026-12-09T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "8e6b1c07d0",
+    "title": "Mazda et OpenAI réinventent la conception automobile avec Astra",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-09T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "ed1489c863",
+    "title": "Réponse coordonnée aux vulnérabilités critiques avec AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-09T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "6e720a665e",
+    "title": "Perplexity améliore la recherche AI avec Codex et Daybreak",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "importance": 4
   }
 ]
