@@ -3382,5 +3382,50 @@
     "source": "OpenAI",
     "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "importance": 4
+  },
+  {
+    "date": "2026-12-10T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "9aaa3714ce",
+    "title": "OpenAI et Moonshot introduisent des interventions contre la violence",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-10T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "e472e806ce",
+    "title": "Google AI Ultra permet d'accéder aux modèles Gemini 4 dans des outils de codage",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-10T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "39b148bd8d",
+    "title": "Hugging Face lance recall-eval pour évaluer la mémoire des agents de codage",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/recall-eval",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-10T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "ab54aee8fe",
+    "title": "Google co-conçoit un assistant de recherche AI pour les décideurs",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-10T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "4016d38194",
+    "title": "Google déploie l'agent Gemini pour le travail",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "importance": 4
   }
 ]
