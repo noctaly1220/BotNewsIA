@@ -3427,5 +3427,32 @@
     "source": "The Verge AI",
     "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
     "importance": 4
+  },
+  {
+    "date": "2026-12-10T19:07:54+01:00",
+    "mode": "evening",
+    "short_id": "a66c1182f9",
+    "title": "Lancement de Gemini Transcribe pour une transcription audio précise",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-10T19:07:54+01:00",
+    "mode": "evening",
+    "short_id": "f3b98ebd5c",
+    "title": "AlphaFold Kinome : Comprendre le fonctionnement cellulaire",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-10T19:07:54+01:00",
+    "mode": "evening",
+    "short_id": "1da7d8d014",
+    "title": "Mises à jour de SynthID Detector pour la vérification de contenu",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+    "importance": 4
   }
 ]
