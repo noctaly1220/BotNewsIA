@@ -3454,5 +3454,50 @@
     "source": "Google AI Blog",
     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
     "importance": 4
+  },
+  {
+    "date": "2026-12-11T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "4009cd96dd",
+    "title": "GPT-6.2 Astra : Reconstruction de structures moléculaires",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-11T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "413991a54a",
+    "title": "Données ouvertes des modèles Nemotron",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-11T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "33270ab39e",
+    "title": "Entraînement du prochain Olmo avec Google Cloud TPUs",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-11T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "83f53d7fcb",
+    "title": "TranscribePsy2 : Reconnaissance vocale multilingue améliorée",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-11T08:08:00+01:00",
+    "mode": "morning",
+    "short_id": "361e2de483",
+    "title": "Rapports standardisés pour l'évaluation des manipulations nuisibles",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "importance": 4
   }
 ]
