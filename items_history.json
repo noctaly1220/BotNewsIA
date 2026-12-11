@@ -3499,5 +3499,32 @@
     "source": "Hugging Face Blog",
     "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
     "importance": 4
+  },
+  {
+    "date": "2026-12-11T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "7ca95df875",
+    "title": "DeepMind présente des modèles pour réduire la congestion des réseaux électriques",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-11T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "5232e4b68b",
+    "title": "Hugging Face lance un outil pour copier des données d'AWS S3",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-11T19:08:02+01:00",
+    "mode": "evening",
+    "short_id": "e81222d193",
+    "title": "Mozilla utilise GPT-6 Cyber pour détecter des bugs dans Firefox",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "importance": 4
   }
 ]
