@@ -3562,5 +3562,32 @@
     "source": "Hacker News",
     "link": "https://www.anthropic.com/news/risk-report-updates",
     "importance": 3
+  },
+  {
+    "date": "2026-12-12T19:07:54+01:00",
+    "mode": "evening",
+    "short_id": "3c0dfe4adc",
+    "title": "Anciens d'OpenAI et Anthropic militent pour la régulation de l'IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-12T19:07:54+01:00",
+    "mode": "evening",
+    "short_id": "90ea77f72b",
+    "title": "OpenAI fait face à un ralentissement majeur de ses revenus",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-12T19:07:54+01:00",
+    "mode": "evening",
+    "short_id": "afe76e6527",
+    "title": "Elizabeth Warren prépare des régulations strictes pour l'IA",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "importance": 4
   }
 ]
