@@ -3526,5 +3526,41 @@
     "source": "OpenAI",
     "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "importance": 4
+  },
+  {
+    "date": "2026-12-12T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "c530ccf189",
+    "title": "OpenAI dévoile GPT-6.3 Astra, un modèle IA avancé",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-12T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "3b891474f1",
+    "title": "Communication entre agents : quand est-ce utile ?",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-12T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "1dff474bfb",
+    "title": "Stratégies d'évolution pour le fine-tuning des LLMs",
+    "source": "Hacker News",
+    "link": "https://arxiv.org/abs/2509.24372",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-12T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "88ab0d834e",
+    "title": "Mise à jour sur les risques d'alignement et R&D IA",
+    "source": "Hacker News",
+    "link": "https://www.anthropic.com/news/risk-report-updates",
+    "importance": 3
   }
 ]
