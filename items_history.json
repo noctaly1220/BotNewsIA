@@ -2,15 +2,6 @@
   {
     "date": "2026-10-20T21:10:54+02:00",
     "mode": "morning",
-    "short_id": "ef73bf2ace",
-    "title": "FairStress : évaluation de l'équité dans les LLM",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/allenai/fairstress",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-20T21:10:54+02:00",
-    "mode": "morning",
     "short_id": "39e60f901a",
     "title": "Hugging Face et TorchTPU : support natif pour TPUs",
     "source": "Hugging Face Blog",
@@ -3598,5 +3589,14 @@
     "source": "Hacker News",
     "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
     "importance": 3
+  },
+  {
+    "date": "2026-12-13T19:07:33+01:00",
+    "mode": "evening",
+    "short_id": "3651c96315",
+    "title": "Des jeux vidéo pour contrer les cyberattaques IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+    "importance": 4
   }
 ]
