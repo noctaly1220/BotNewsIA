@@ -2,33 +2,6 @@
   {
     "date": "2026-10-20T21:10:54+02:00",
     "mode": "morning",
-    "short_id": "1cfb6291fa",
-    "title": "OpenAI acquiert Orchestra Bio pour le développement de médicaments",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-20T21:10:54+02:00",
-    "mode": "morning",
-    "short_id": "1dbe226330",
-    "title": "Amélioration des modèles pour les langages de programmation peu documentés",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/low-resource-programming-languages",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-20T21:10:54+02:00",
-    "mode": "morning",
-    "short_id": "e8a8161ff8",
-    "title": "NVIDIA Cosmos3-H-Dreams : simulation chirurgicale générative",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/nvidia/cosmos3-h-dreams",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-20T21:10:54+02:00",
-    "mode": "morning",
     "short_id": "ef73bf2ace",
     "title": "FairStress : évaluation de l'équité dans les LLM",
     "source": "Hugging Face Blog",
@@ -3589,5 +3562,41 @@
     "source": "The Verge AI",
     "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
     "importance": 4
+  },
+  {
+    "date": "2026-12-13T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "78abf4bc5c",
+    "title": "OpenAI valide la conjecture de Riemann étendue avec Lean",
+    "source": "Hacker News",
+    "link": "https://math.mit.edu/~drew/erh",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-13T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "6cdfccfe5e",
+    "title": "Des jeux vidéo détournent des cyberattaques IA",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-13T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "145f5dd3b2",
+    "title": "OpenAI mesure son impact environnemental de manière incomplète",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-13T08:07:49+01:00",
+    "mode": "morning",
+    "short_id": "03fade185d",
+    "title": "OpenAI revendique une preuve de la conjecture de Schanuel",
+    "source": "Hacker News",
+    "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "importance": 3
   }
 ]
