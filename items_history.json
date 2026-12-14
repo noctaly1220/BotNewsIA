@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-10-22T13:16:32+02:00",
-    "mode": "morning",
-    "short_id": "e270f5ba46",
-    "title": "Gouvernance démocratique de l'IA avancée : renforcer les défenseurs cyber",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/empowering-cyber-defenders",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-22T18:44:24+02:00",
-    "mode": "evening",
-    "short_id": "feacd6de00",
-    "title": "DeepSeek lève 15 milliards malgré des restrictions américaines",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-22T18:44:24+02:00",
-    "mode": "evening",
-    "short_id": "eda525050c",
-    "title": "Uber déploie ChatGPT Work pour tous ses employés",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/uber-chatgpt-work-rollout",
-    "importance": 4
-  },
-  {
     "date": "2026-10-22T18:44:24+02:00",
     "mode": "evening",
     "short_id": "ea92da5c12",
@@ -3598,5 +3571,32 @@
     "source": "Simon Willison",
     "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
     "importance": 3
+  },
+  {
+    "date": "2026-12-14T19:07:50+01:00",
+    "mode": "evening",
+    "short_id": "aa149d83f9",
+    "title": "Google lance Gemini agent pour concurrencer Instinct et Muse",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-14T19:07:50+01:00",
+    "mode": "evening",
+    "short_id": "34e3f7bbc2",
+    "title": "Meta prévoit de scanner des millions de livres pour entraîner son IA",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-14T19:07:50+01:00",
+    "mode": "evening",
+    "short_id": "295fb28d66",
+    "title": "Des médecins créent des clones IA pour le marché pharmaceutique",
+    "source": "MIT Technology Review AI",
+    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+    "importance": 4
   }
 ]
