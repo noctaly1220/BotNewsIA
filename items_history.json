@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-10-20T21:10:54+02:00",
-    "mode": "morning",
-    "short_id": "39e60f901a",
-    "title": "Hugging Face et TorchTPU : support natif pour TPUs",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/hf-torchtpu",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-22T13:16:32+02:00",
-    "mode": "morning",
-    "short_id": "95dedf578d",
-    "title": "Les modèles OpenAI arrivent sur Google Cloud pour des workflows avancés",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/openai-models-google-cloud",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-22T13:16:32+02:00",
-    "mode": "morning",
-    "short_id": "64ddfb139f",
-    "title": "Des agents IA pour découvrir de nouvelles pistes dans les données biologiques",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-22T13:16:32+02:00",
-    "mode": "morning",
-    "short_id": "de9db6f384",
-    "title": "Coordination globale pour corriger des vulnérabilités critiques dans PHP",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-22T13:16:32+02:00",
-    "mode": "morning",
-    "short_id": "3fe372fb2e",
-    "title": "Cloudflare relie découverte de vulnérabilités et défense avec OpenAI",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/cloudflare-cyber",
-    "importance": 4
-  },
-  {
     "date": "2026-10-22T13:16:32+02:00",
     "mode": "morning",
     "short_id": "e270f5ba46",
@@ -3598,5 +3553,50 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
     "importance": 4
+  },
+  {
+    "date": "2026-12-14T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "7b9eec9164",
+    "title": "Un agent IA craque le chiffrement HDCP 2.x de 303 moniteurs",
+    "source": "Hacker News",
+    "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-14T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "36f69b9bba",
+    "title": "GPT-6.3 Astra excelle dans la création de vidéos et modélisation 3D",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-14T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "85dbfcb0f4",
+    "title": "Les LLM génèrent l'équivalent d'internet public tous les 15 jours",
+    "source": "Hacker News",
+    "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-14T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "d5827ccf0e",
+    "title": "Une campagne malveillante cible les agents IA sur GitHub",
+    "source": "Hacker News",
+    "link": "https://www.air.security/blog-posts/ai-hulud",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-14T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "c080168af4",
+    "title": "Le CLI shot-scraper permet de créer des vidéos d'interactions web",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+    "importance": 3
   }
 ]
