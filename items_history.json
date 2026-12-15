@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-10-23T08:07:49+02:00",
-    "mode": "morning",
-    "short_id": "0e5fad3ca5",
-    "title": "Prévisions avec les modèles Granite d'IBM",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-23T18:35:10+02:00",
-    "mode": "evening",
-    "short_id": "ee4c22366e",
-    "title": "OpenAI optimise Habitat pour 1 milliard d'utilisateurs de ChatGPT",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-23T18:35:10+02:00",
-    "mode": "evening",
-    "short_id": "2b3f616d26",
-    "title": "Vérifiez si votre modèle fonctionne sur AWS Trainium",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/torch-neuronx-model-support",
-    "importance": 4
-  },
-  {
     "date": "2026-10-23T18:35:10+02:00",
     "mode": "evening",
     "short_id": "f674cb3a2e",
@@ -3597,6 +3570,33 @@
     "title": "Kara lève 8,2 millions pour refroidir les puces AI avec des diamants",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T19:07:51+01:00",
+    "mode": "evening",
+    "short_id": "c6f69cb698",
+    "title": "Gemini 4 : un outil pour accélérer la recherche scientifique",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T19:07:51+01:00",
+    "mode": "evening",
+    "short_id": "8613b98d30",
+    "title": "Claude utilisé dans un recrutement trompeur pour la Russie",
+    "source": "Anthropic",
+    "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T19:07:51+01:00",
+    "mode": "evening",
+    "short_id": "f32437f6f0",
+    "title": "Lyria 4 : une nouvelle approche de la génération musicale",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
     "importance": 4
   }
 ]
