@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-10-22T18:44:24+02:00",
-    "mode": "evening",
-    "short_id": "ea92da5c12",
-    "title": "ChatGPT Ads atteint 1 milliard de dollars en moins de 200 jours",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/building-chatgpt-ad-stack",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-23T08:07:49+02:00",
-    "mode": "morning",
-    "short_id": "891b7e0bbf",
-    "title": "API Decisions : des décisions rapides pour vos applications",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/decisions-api",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-23T08:07:49+02:00",
-    "mode": "morning",
-    "short_id": "bdc7b775ab",
-    "title": "Agent Skills : un don à la fondation Agentic AI",
-    "source": "Anthropic",
-    "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-23T08:07:49+02:00",
-    "mode": "morning",
-    "short_id": "51888f116f",
-    "title": "ThinkingBox : des récompenses pour agents post-formation",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-23T08:07:49+02:00",
-    "mode": "morning",
-    "short_id": "67297d2df9",
-    "title": "OlmoEarth v1.3 : embeddings satellites avancés",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/allenai/olmoearth-v1-3",
-    "importance": 4
-  },
-  {
     "date": "2026-10-23T08:07:49+02:00",
     "mode": "morning",
     "short_id": "0e5fad3ca5",
@@ -3597,6 +3552,51 @@
     "title": "Des médecins créent des clones IA pour le marché pharmaceutique",
     "source": "MIT Technology Review AI",
     "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "cf43bdf132",
+    "title": "Ollive AI vérifie les agents avec Decisions API et Codex",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "227cc7531f",
+    "title": "ProgInf : des programmes auto-vérifiants pour les requêtes",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "300e45c3aa",
+    "title": "Le nouvel agent Gemini pour des conversations continues",
+    "source": "Hacker News",
+    "link": "https://gemini.google/overview/agent",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "3d2aa9220e",
+    "title": "Perplexity lève des fonds à une valorisation de 35 milliards de dollars",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-15T08:07:56+01:00",
+    "mode": "morning",
+    "short_id": "efa3fc98fa",
+    "title": "Kara lève 8,2 millions pour refroidir les puces AI avec des diamants",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
     "importance": 4
   }
 ]
