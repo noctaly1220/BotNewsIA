@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-10-25T08:07:53+01:00",
-    "mode": "morning",
-    "short_id": "b5d56d5ca5",
-    "title": "Oai-math-revised : un hub communautaire pour améliorer les écrits mathématiques d'OpenAI",
-    "source": "Hacker News",
-    "link": "https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups",
-    "importance": 3
-  },
-  {
-    "date": "2026-10-25T19:07:43+01:00",
-    "mode": "evening",
-    "short_id": "b411fbb248",
-    "title": "Le subreddit r/opensource interdit les projets utilisant l'IA",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1018217/reddit-opensource-ai-ban",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-25T19:07:43+01:00",
-    "mode": "evening",
-    "short_id": "b83204b7e9",
-    "title": "Un CNN de 10 ans surpasse des LLMs récents pour le diagnostic du cancer de la peau",
-    "source": "Hacker News",
-    "link": "https://lynchlab.net/llm-skin-cancer",
-    "importance": 4
-  },
-  {
     "date": "2026-10-25T19:07:43+01:00",
     "mode": "evening",
     "short_id": "79ffda0a47",
@@ -3597,6 +3570,33 @@
     "title": "Quatre États poursuivent des géants de l'IA pour sécurité publique",
     "source": "The Verge AI",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-17T19:08:13+01:00",
+    "mode": "evening",
+    "short_id": "1868313c16",
+    "title": "Mistral AI dévoile les modèles Mistral 5 Flash et Nano",
+    "source": "Hacker News",
+    "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-17T19:08:13+01:00",
+    "mode": "evening",
+    "short_id": "699859a80f",
+    "title": "Anthropic lance Claude Conjectures pour la recherche scientifique",
+    "source": "Anthropic",
+    "link": "https://www.anthropic.com/conjectures",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-17T19:08:13+01:00",
+    "mode": "evening",
+    "short_id": "ee706ac258",
+    "title": "Granite Switch 4.1.2 améliore les modèles d'IA modulaires",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "importance": 4
   }
 ]
