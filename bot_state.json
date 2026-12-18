@@ -1,6 +1,5 @@
 {
   "done_slots": [
-    "2026-12-13-evening",
     "2026-12-14-morning",
     "2026-12-14-evening",
     "2026-12-15-morning",
@@ -9,7 +8,8 @@
     "2026-12-16-evening",
     "2026-12-17-morning",
     "2026-12-17-evening",
-    "2026-12-18-morning"
+    "2026-12-18-morning",
+    "2026-12-18-evening"
   ],
   "tg_offset": 0
 }

@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-10-26T19:07:56+01:00",
-    "mode": "evening",
-    "short_id": "27334100e8",
-    "title": "OpenAI publie des données sur l'utilisation de ChatGPT au travail",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/chatgpt-expanding-world-of-work",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-26T19:07:56+01:00",
-    "mode": "evening",
-    "short_id": "4d610e220c",
-    "title": "OpenAI améliore la migration de code COBOL vers des langages modernes",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1018434/cobol-migration-legacy-code-openai-anthropic",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-27T08:08:00+01:00",
-    "mode": "morning",
-    "short_id": "8eb6001a83",
-    "title": "OpenAI collabore avec des chercheurs pour améliorer la compréhension scientifique",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-    "importance": 4
-  },
-  {
     "date": "2026-10-27T08:08:00+01:00",
     "mode": "morning",
     "short_id": "a9c488820a",
@@ -3597,6 +3570,33 @@
     "title": "EmbeddingGemma pour la biomédecine",
     "source": "Google AI Blog",
     "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-18T18:39:07+01:00",
+    "mode": "evening",
+    "short_id": "59a3bc9939",
+    "title": "GPT-Live-1.2 : vidéo en duplex intégral pour ChatGPT",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-18T18:39:07+01:00",
+    "mode": "evening",
+    "short_id": "88243b2551",
+    "title": "Intelligent UI : des réponses plus visuelles dans ChatGPT",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-18T18:39:07+01:00",
+    "mode": "evening",
+    "short_id": "d83a856607",
+    "title": "ChatGPT for Marketing : des campagnes ambitieuses",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/market-beyond-your-means",
     "importance": 4
   }
 ]
