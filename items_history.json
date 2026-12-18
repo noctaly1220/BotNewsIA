@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-10-25T19:07:43+01:00",
-    "mode": "evening",
-    "short_id": "79ffda0a47",
-    "title": "L'IA n'apporte aucun bénéfice financier aux entreprises hors secteur technologique",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-26T08:07:46+01:00",
-    "mode": "morning",
-    "short_id": "2408884424",
-    "title": "OpenAI et Anthropic réduisent leurs prix de LLM jusqu'à 80%",
-    "source": "Hacker News",
-    "link": "https://minimaxir.com/2026/10/cheap-llms",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-26T08:07:46+01:00",
-    "mode": "morning",
-    "short_id": "ab1f7cff37",
-    "title": "Les changements de recherche AI de Google perturbent l'édition en ligne",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/column/1017983/google-ai-search-online-publishing",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-26T08:07:46+01:00",
-    "mode": "morning",
-    "short_id": "f5cb82d0af",
-    "title": "CrowdGPT - Un LLM entraîné collaborativement",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xff9e4/crowdgpt_a_collaboratively_trained_llm",
-    "importance": 3
-  },
-  {
-    "date": "2026-10-26T19:07:56+01:00",
-    "mode": "evening",
-    "short_id": "9a064d9590",
-    "title": "Anthropic dépose un dossier pour une introduction en bourse",
-    "source": "Anthropic",
-    "link": "https://www.anthropic.com/news/s1-sec",
-    "importance": 5
-  },
-  {
     "date": "2026-10-26T19:07:56+01:00",
     "mode": "evening",
     "short_id": "27334100e8",
@@ -3597,6 +3552,51 @@
     "title": "Granite Switch 4.1.2 améliore les modèles d'IA modulaires",
     "source": "Hugging Face Blog",
     "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-18T08:08:23+01:00",
+    "mode": "morning",
+    "short_id": "12be5a0248",
+    "title": "Mistral 5 Nano et Flash : modèles IA ultra-efficaces",
+    "source": "Hacker News",
+    "link": "https://mistral.ai/news/mistral-5",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-18T08:08:23+01:00",
+    "mode": "morning",
+    "short_id": "bfb1dfb3f5",
+    "title": "Transcription arabe améliorée avec NVIDIA Nemotron 3.5",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-18T08:08:23+01:00",
+    "mode": "morning",
+    "short_id": "26040c66e2",
+    "title": "Molmo 3 : segmentation et pointage améliorés",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-18T08:08:23+01:00",
+    "mode": "morning",
+    "short_id": "41ca1e71c1",
+    "title": "SmolSwarm : collaboration par auto-distillation",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-18T08:08:23+01:00",
+    "mode": "morning",
+    "short_id": "4b512fbdde",
+    "title": "EmbeddingGemma pour la biomédecine",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
     "importance": 4
   }
 ]
