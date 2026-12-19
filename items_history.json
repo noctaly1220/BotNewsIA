@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-10-27T18:34:36+01:00",
-    "mode": "evening",
-    "short_id": "f3e020b4ef",
-    "title": "Anthropic a utilisé illégalement des livres de Stanford pour Claude",
-    "source": "Hacker News",
-    "link": "https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-27T18:34:36+01:00",
-    "mode": "evening",
-    "short_id": "c417f8e3d3",
-    "title": "OpenAI et Oracle unissent leurs forces pour ChatGPT",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/oracle-apps-in-chatgpt",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-28T08:07:58+01:00",
-    "mode": "morning",
-    "short_id": "db05b50ceb",
-    "title": "Poursuite contre OpenAI pour conseils médicaux inappropriés via ChatGPT",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication",
-    "importance": 5
-  },
-  {
     "date": "2026-10-28T08:07:58+01:00",
     "mode": "morning",
     "short_id": "550f4d8863",
@@ -3597,6 +3570,33 @@
     "title": "Gemini Helium : performances améliorées pour des tâches complexes",
     "source": "Hacker News",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-19T17:37:13+01:00",
+    "mode": "evening",
+    "short_id": "a6e5a764e5",
+    "title": "Skydive de ChatGPT maintenant disponible sur Windows",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-19T17:37:13+01:00",
+    "mode": "evening",
+    "short_id": "7d4d9ecdf3",
+    "title": "Anthropic cherche des scientifiques pour tester Claude en biologie",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-19T17:37:13+01:00",
+    "mode": "evening",
+    "short_id": "fa60cc525b",
+    "title": "Anthropic veut réguler le développement de l'IA, Wall Street parie sur sa croissance",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
     "importance": 4
   }
 ]
