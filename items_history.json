@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-10-28T19:07:52+01:00",
-    "mode": "evening",
-    "short_id": "67c6b18b0a",
-    "title": "Legora : un système d'exploitation agentique pour le travail juridique",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-28T19:07:52+01:00",
-    "mode": "evening",
-    "short_id": "ec733f799e",
-    "title": "NVIDIA Nemotron 3.5 Transcribe : transcription multilingue intelligente",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-    "importance": 4
-  },
-  {
     "date": "2026-10-29T08:07:49+01:00",
     "mode": "morning",
     "short_id": "7b5653451a",
@@ -3597,6 +3579,24 @@
     "title": "Critique d'un contrôleur sur l'IA dans le contrôle aérien",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-20T17:55:14+01:00",
+    "mode": "evening",
+    "short_id": "8eb530568d",
+    "title": "OpenAI revendique la résolution d'un problème mathématique prestigieux",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-20T17:55:14+01:00",
+    "mode": "evening",
+    "short_id": "54c0130a11",
+    "title": "Google lance un outil open-source pour réduire l'utilisation des tokens des agents de codage",
+    "source": "Hacker News",
+    "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
     "importance": 4
   }
 ]
