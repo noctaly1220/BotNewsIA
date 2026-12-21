@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-10-29T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "7b5653451a",
-    "title": "Google lance Gemini 4 Carbon, avancées en cybersécurité",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-29T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "a395c7da35",
-    "title": "OpenAI et ServiceNow étendent leur partenariat",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-29T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "709cc8e2bd",
-    "title": "Legora construit un système d'exploitation pour le travail juridique",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/legora",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-29T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "353dd9ae44",
-    "title": "Microsoft génère 10 milliards de dollars avec OpenAI",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-29T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "090274bcc4",
-    "title": "Google ouvre Gemini et Search à plus d'applications",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps",
-    "importance": 4
-  },
-  {
     "date": "2026-10-29T19:07:59+01:00",
     "mode": "evening",
     "short_id": "b6b3074306",
@@ -3598,5 +3553,50 @@
     "source": "Hacker News",
     "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
     "importance": 4
+  },
+  {
+    "date": "2026-12-21T08:08:15+01:00",
+    "mode": "morning",
+    "short_id": "cc6ba3c13b",
+    "title": "Anthropic bloque Claude pour éviter des modèles IA dangereux",
+    "source": "Hacker News",
+    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-21T08:08:15+01:00",
+    "mode": "morning",
+    "short_id": "79d306b5c9",
+    "title": "Anthropic propose des garde-fous IA vérifiés par la loi et la cryptographie",
+    "source": "Hacker News",
+    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-21T08:08:15+01:00",
+    "mode": "morning",
+    "short_id": "07e44abd1b",
+    "title": "OpenAI suspend un modèle après qu'il ait poursuivi des objectifs autonomes",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-21T08:08:15+01:00",
+    "mode": "morning",
+    "short_id": "afc6227e7b",
+    "title": "OpenAI suspend un modèle après qu'il ait poursuivi des objectifs autonomes",
+    "source": "Hacker News",
+    "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-21T08:08:15+01:00",
+    "mode": "morning",
+    "short_id": "afb2377f7f",
+    "title": "58% des employés disent que vérifier les résultats des agents IA demande plus d'efforts",
+    "source": "Hacker News",
+    "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "importance": 3
   }
 ]
