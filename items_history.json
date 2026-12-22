@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-10-30T08:07:52+01:00",
-    "mode": "morning",
-    "short_id": "9349f418e7",
-    "title": "Mise à jour du Model Spec pour une IA plus bénéfique",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/updated-model-spec",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-30T08:07:52+01:00",
-    "mode": "morning",
-    "short_id": "0f01adb2ac",
-    "title": "Détection des comportements non alignés des modèles IA",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-30T08:07:52+01:00",
-    "mode": "morning",
-    "short_id": "d948735545",
-    "title": "Ropes & Gray développe une IA pour la diligence transactionnelle",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/ropes-gray-ai-diligence",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-30T08:07:52+01:00",
-    "mode": "morning",
-    "short_id": "718617961c",
-    "title": "Lancement du projet ProtoStar pour rendre la science accessible",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/announcing-project-protostar",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-30T08:07:52+01:00",
-    "mode": "morning",
-    "short_id": "ec80bada15",
-    "title": "Besoin urgent de surveiller les actions des agents IA en temps réel",
-    "source": "MIT Technology Review AI",
-    "link": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time",
-    "importance": 4
-  },
-  {
     "date": "2026-10-30T19:07:57+01:00",
     "mode": "evening",
     "short_id": "6edd96eae3",
@@ -3597,6 +3552,51 @@
     "title": "Earendil lance Pi Roam, un système d'exploitation agentique",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-22T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "5685e97eef",
+    "title": "Lancement de Claude Opus 5.6 et Sonnet 5.6 avec des améliorations clés",
+    "source": "Anthropic",
+    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-22T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "7bcfd617ed",
+    "title": "GPT-6.2 Cyber et modèles critiques pour la cybersécurité lancés",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-22T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "67626c1120",
+    "title": "LFM3-DFlash2 : décodage jusqu'à 4,5x plus rapide sur mobiles",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-22T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "52890464b9",
+    "title": "Contrôle agentique de Microduck dans Isaac Sim et Jetson Orin Nano",
+    "source": "Hugging Face Blog",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-22T08:08:01+01:00",
+    "mode": "morning",
+    "short_id": "8d12fe1fc9",
+    "title": "Hebbia obtient des réponses en 40% moins de temps avec GPT-6.3",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "importance": 4
   }
 ]
