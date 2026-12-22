@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-10-30T19:07:57+01:00",
-    "mode": "evening",
-    "short_id": "6edd96eae3",
-    "title": "Porte dérobée dans l'extension Claude Code pour VS Code",
-    "source": "Hacker News",
-    "link": "https://phorion.io/blog/offical-claude-code-vsx-compromise",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-30T19:07:57+01:00",
-    "mode": "evening",
-    "short_id": "a86d24c59c",
-    "title": "OpenAI renforce la sécurité pour les adolescents sur ChatGPT",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-30T19:07:57+01:00",
-    "mode": "evening",
-    "short_id": "4aa6b4f103",
-    "title": "Éditez des fichiers Google Docs directement dans les chats Gemini",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
-    "importance": 4
-  },
-  {
     "date": "2026-10-31T08:07:49+01:00",
     "mode": "morning",
     "short_id": "5229178591",
@@ -3597,6 +3570,33 @@
     "title": "Hebbia obtient des réponses en 40% moins de temps avec GPT-6.3",
     "source": "OpenAI",
     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-22T19:08:05+01:00",
+    "mode": "evening",
+    "short_id": "405742c61e",
+    "title": "Google DeepMind lance un agent de sécurité pour IA en temps réel",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-22T19:08:05+01:00",
+    "mode": "evening",
+    "short_id": "2a519ed88f",
+    "title": "Mistral AI crée Mistral Discovery pour l'IA en recherche scientifique",
+    "source": "Hacker News",
+    "link": "https://mistral.ai/news/mistral-discovery",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-22T19:08:05+01:00",
+    "mode": "evening",
+    "short_id": "48563e6cfd",
+    "title": "Anthropic présente des modèles avec des restrictions sur la recherche en IA",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "importance": 4
   }
 ]
