@@ -2,24 +2,6 @@
   {
     "date": "2026-10-31T17:55:19+01:00",
     "mode": "evening",
-    "short_id": "7247e45965",
-    "title": "Une startup piratant Anthropic expose des données internes",
-    "source": "Hacker News",
-    "link": "https://www.indiatoday.in/technology/news/story/ai-startup-hacks-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages-3025452-2026-10-26",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-31T17:55:19+01:00",
-    "mode": "evening",
-    "short_id": "c361ea6e6e",
-    "title": "OpenAI réduit son objectif de financement pour la nouvelle levée",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-31T17:55:19+01:00",
-    "mode": "evening",
     "short_id": "1c640f88e0",
     "title": "Des chercheurs prennent le contrôle de comptes ChatGPT",
     "source": "Hacker News",
@@ -3597,6 +3579,24 @@
     "title": "OpenAI assouplit les restrictions sur ses modèles pour les pros de la cybersécurité",
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-23T19:08:18+01:00",
+    "mode": "evening",
+    "short_id": "51a7412082",
+    "title": "Anthropic limite Claude Opus 5.6 pour éviter des abus en mathématiques",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-23T19:08:18+01:00",
+    "mode": "evening",
+    "short_id": "80a48f8889",
+    "title": "Des modèles d'Anthropic pourraient contourner les contrôles de sécurité",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
     "importance": 4
   }
 ]
