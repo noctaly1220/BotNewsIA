@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-10-31T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "5229178591",
-    "title": "Thrive Holdings acquiert ADT pour 7,6 milliards de dollars",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt",
-    "importance": 5
-  },
-  {
-    "date": "2026-10-31T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "84abd1857d",
-    "title": "OpenAI facilite l'expression des préférences d'entraînement AI par les sites",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-31T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "1abfdb6dc9",
-    "title": "Anthropic pourrait recevoir une note 'junk' après son IPO",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-31T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "42474e9193",
-    "title": "Le premier satellite de centre de données de Google est en ligne",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry",
-    "importance": 4
-  },
-  {
-    "date": "2026-10-31T08:07:49+01:00",
-    "mode": "morning",
-    "short_id": "574dbaf7fc",
-    "title": "Le fair use bénéficie à tous dans le contexte de l'IA",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/fair-use-benefits-everyone",
-    "importance": 3
-  },
-  {
     "date": "2026-10-31T17:55:19+01:00",
     "mode": "evening",
     "short_id": "7247e45965",
@@ -3597,6 +3552,51 @@
     "title": "Anthropic présente des modèles avec des restrictions sur la recherche en IA",
     "source": "The Verge AI",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-23T08:09:01+01:00",
+    "mode": "morning",
+    "short_id": "485b3725f8",
+    "title": "ChatGPT pour services financiers s'améliore avec GPT-6.3 Astra",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-23T08:09:01+01:00",
+    "mode": "morning",
+    "short_id": "bcb138e277",
+    "title": "OpenAI impose des cas de sécurité pour les nouvelles recherches",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-23T08:09:01+01:00",
+    "mode": "morning",
+    "short_id": "c05100c725",
+    "title": "Google relance Gemini avec des modèles performants et rapides",
+    "source": "Hacker News",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-23T08:09:01+01:00",
+    "mode": "morning",
+    "short_id": "fa3810a23f",
+    "title": "Contribuez vos journaux d'agents pour accélérer la recherche LLM open-source",
+    "source": "Hacker News",
+    "link": "https://commontraces.org/",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-23T08:09:01+01:00",
+    "mode": "morning",
+    "short_id": "84fa61836d",
+    "title": "OpenAI assouplit les restrictions sur ses modèles pour les pros de la cybersécurité",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
     "importance": 4
   }
 ]
