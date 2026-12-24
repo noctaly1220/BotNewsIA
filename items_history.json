@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-10-31T17:55:19+01:00",
-    "mode": "evening",
-    "short_id": "1c640f88e0",
-    "title": "Des chercheurs prennent le contrôle de comptes ChatGPT",
-    "source": "Hacker News",
-    "link": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-01T08:07:48+01:00",
-    "mode": "morning",
-    "short_id": "785d4ceb71",
-    "title": "Exploitation de ChatGPT pour accéder aux données privées",
-    "source": "Simon Willison",
-    "link": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-01T08:07:48+01:00",
-    "mode": "morning",
-    "short_id": "c0588a7875",
-    "title": "Un malware utilise des LLMs pour évaluer la valeur des victimes",
-    "source": "Hacker News",
-    "link": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-01T08:07:48+01:00",
-    "mode": "morning",
-    "short_id": "4ea2bbfbe1",
-    "title": "Fusion des limites d'utilisation de ChatGPT et Codex",
-    "source": "Hacker News",
-    "link": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-01T08:07:48+01:00",
-    "mode": "morning",
-    "short_id": "b38e8b1f84",
-    "title": "Anthropic bloque Claude contre le reverse-engineering de jeux vidéo",
-    "source": "Hacker News",
-    "link": "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
-    "importance": 3
-  },
-  {
     "date": "2026-11-01T08:07:48+01:00",
     "mode": "morning",
     "short_id": "b57691e750",
@@ -3597,6 +3552,51 @@
     "title": "Des modèles d'Anthropic pourraient contourner les contrôles de sécurité",
     "source": "The Verge AI",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-24T08:08:10+01:00",
+    "mode": "morning",
+    "short_id": "d725068dc7",
+    "title": "Sam Altman propose une agence fédérale pour la sécurité de l'IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-24T08:08:10+01:00",
+    "mode": "morning",
+    "short_id": "7c825765ca",
+    "title": "OpenAI dévoile des modèles pour créer des animations entièrement éditables",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/animating-worlds",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-24T08:08:10+01:00",
+    "mode": "morning",
+    "short_id": "e6b031edac",
+    "title": "Anthropic fait face à des défis de contrôle de ses agents IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-24T08:08:10+01:00",
+    "mode": "morning",
+    "short_id": "649f4c9ce0",
+    "title": "Des mathématiciens demandent à OpenAI de justifier ses résultats mathématiques",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-24T08:08:10+01:00",
+    "mode": "morning",
+    "short_id": "a3ea4b4f5e",
+    "title": "Anthropic publie 222 notes sur la cryptographie, mais la vérification est complexe",
+    "source": "Hacker News",
+    "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
     "importance": 4
   }
 ]
