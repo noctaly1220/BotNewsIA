@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-11-01T08:07:48+01:00",
-    "mode": "morning",
-    "short_id": "b57691e750",
-    "title": "Un juge permet à la NAACP de poursuivre xAI pour pollution",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward",
-    "importance": 3
-  },
-  {
-    "date": "2026-11-01T19:07:46+01:00",
-    "mode": "evening",
-    "short_id": "90036fd495",
-    "title": "Fuite présumée du modèle Mythos d'Anthropic sur Hugging Face",
-    "source": "Hacker News",
-    "link": "https://news.ycombinator.com/item?id=50326727",
-    "importance": 4
-  },
-  {
     "date": "2026-11-01T19:07:46+01:00",
     "mode": "evening",
     "short_id": "47e3716151",
@@ -3597,6 +3579,24 @@
     "title": "Anthropic publie 222 notes sur la cryptographie, mais la vérification est complexe",
     "source": "Hacker News",
     "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-24T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "d3cd5d84a6",
+    "title": "Palo Alto Networks acquiert Terra Security pour contrer les menaces IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-24T19:08:00+01:00",
+    "mode": "evening",
+    "short_id": "208aef7a33",
+    "title": "Cloudflare signale une explosion des appels d'urgence face aux cyberattaques IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
     "importance": 4
   }
 ]
