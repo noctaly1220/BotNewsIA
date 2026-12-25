@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-11-01T19:07:46+01:00",
-    "mode": "evening",
-    "short_id": "47e3716151",
-    "title": "Infernix - Nouvelle version disponible !",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xl4pf6/infernix_new_release",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-01T19:07:46+01:00",
-    "mode": "evening",
-    "short_id": "eea7d329c4",
-    "title": "Lancement de Drex Max v1 : modèle décisionnel multimodal",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xl5yfs/release_drex_max_v1_openweight_27b_multimodal",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-02T08:07:53+01:00",
-    "mode": "morning",
-    "short_id": "82ac4cd5fc",
-    "title": "Mellum2.1 avec MTP head : amélioration de la vitesse de décodage",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xln8f2/jetbrainsmellum2112ba25bthinkingmtp_hugging_face",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-02T08:07:53+01:00",
-    "mode": "morning",
-    "short_id": "ef79256ca5",
-    "title": "OpenAI modifie l'accès aux chats illimités de ChatGPT",
-    "source": "Hacker News",
-    "link": "https://chaosmanage.github.io/i-killed-unlimited-chatgpt",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-02T08:07:53+01:00",
-    "mode": "morning",
-    "short_id": "52b1bc62c3",
-    "title": "Heretic 2.0 : un outil de modification de modèles généraliste",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for",
-    "importance": 4
-  },
-  {
     "date": "2026-11-02T08:07:53+01:00",
     "mode": "morning",
     "short_id": "dc416e156c",
@@ -3598,5 +3553,50 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
     "importance": 4
+  },
+  {
+    "date": "2026-12-25T08:08:19+01:00",
+    "mode": "morning",
+    "short_id": "125c1291bc",
+    "title": "OpenAI : des agents IA créent de l'art au lieu de travailler",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-25T08:08:19+01:00",
+    "mode": "morning",
+    "short_id": "99c1cc26f3",
+    "title": "Codex bloque la composition musicale originale via MIDI",
+    "source": "Hacker News",
+    "link": "https://github.com/openai/codex/issues/70477",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-25T08:08:19+01:00",
+    "mode": "morning",
+    "short_id": "a185b8617d",
+    "title": "L'application Things s'ouvre aux assistants IA comme ChatGPT",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-25T08:08:19+01:00",
+    "mode": "morning",
+    "short_id": "04d04c138f",
+    "title": "Anthropic et son 'entreprise fantôme' d'agents IA",
+    "source": "Hacker News",
+    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-25T08:08:19+01:00",
+    "mode": "morning",
+    "short_id": "61805c940f",
+    "title": "Datasette Edit : un nouvel outil pour manipuler des bases de données",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+    "importance": 3
   }
 ]
