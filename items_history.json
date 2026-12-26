@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-11-02T08:07:53+01:00",
-    "mode": "morning",
-    "short_id": "dc416e156c",
-    "title": "Optimisation de DeepSeek pour un GPU standard",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xljdnj/sorry_sam_my_quite_terrible_home_dram_is_at_100",
-    "importance": 3
-  },
-  {
-    "date": "2026-11-02T08:07:53+01:00",
-    "mode": "morning",
-    "short_id": "8a285766f5",
-    "title": "GLM-5.3-Flash comme principal outil de codage",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xkz4lf/glm53flash_on_our_h200s_does_most_of_my_coding",
-    "importance": 3
-  },
-  {
-    "date": "2026-11-02T19:07:51+01:00",
-    "mode": "evening",
-    "short_id": "6e98f979af",
-    "title": "Anthropic : 33,24 milliards de revenus, mais pertes nettes de 104 milliards",
-    "source": "Hacker News",
-    "link": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
-    "importance": 5
-  },
-  {
-    "date": "2026-11-02T19:07:51+01:00",
-    "mode": "evening",
-    "short_id": "5a014341bc",
-    "title": "OpenAI lance LifeVal pour améliorer l'assistance quotidienne avec ChatGPT",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/lifeval",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-02T19:07:51+01:00",
-    "mode": "evening",
-    "short_id": "b9220a3291",
-    "title": "Qwen confirme que ses futurs modèles resteront open source",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xm28e6/official_statement_qwen_models_will_stick_to_open",
-    "importance": 4
-  },
-  {
     "date": "2026-11-03T08:07:55+01:00",
     "mode": "morning",
     "short_id": "277870ffc8",
@@ -3597,6 +3552,51 @@
     "title": "Datasette Edit : un nouvel outil pour manipuler des bases de données",
     "source": "Simon Willison",
     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-26T08:08:06+01:00",
+    "mode": "morning",
+    "short_id": "73c102af9e",
+    "title": "Claude Opus 5.6 prend la première place de l'Artificial Analysis Intelligence Index",
+    "source": "Hacker News",
+    "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-26T08:08:06+01:00",
+    "mode": "morning",
+    "short_id": "6cd86eead6",
+    "title": "Sholto Douglas d'Anthropic évoque les défis d'Opus 5.6",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-26T08:08:06+01:00",
+    "mode": "morning",
+    "short_id": "e08f68b613",
+    "title": "Des états d'attraction malveillants dans les LLMs",
+    "source": "Hacker News",
+    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-26T08:08:06+01:00",
+    "mode": "morning",
+    "short_id": "b41328d61c",
+    "title": "2026, l'année du 'pace-quitting' en IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-26T08:08:06+01:00",
+    "mode": "morning",
+    "short_id": "977dd5f6b3",
+    "title": "Anthropic utilise-t-il des traces opt-out pour construire des environnements RL ?",
+    "source": "Hacker News",
+    "link": "https://news.ycombinator.com/item?id=51050528",
     "importance": 3
   }
 ]
