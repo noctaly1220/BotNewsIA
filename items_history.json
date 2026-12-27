@@ -2,24 +2,6 @@
   {
     "date": "2026-11-03T08:07:55+01:00",
     "mode": "morning",
-    "short_id": "277870ffc8",
-    "title": "OpenAI améliore Git avec Pando pour un meilleur contrôle de version",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/scaling-git-at-openai",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-03T08:07:55+01:00",
-    "mode": "morning",
-    "short_id": "4094d4340f",
-    "title": "Qodo intègre le contexte dans la révision de code avec Codex",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/qodo-codex-plugin",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-03T08:07:55+01:00",
-    "mode": "morning",
     "short_id": "0db7b6f459",
     "title": "Anthropic dépense plus pour l'IA que pour les salaires des employés",
     "source": "Hacker News",
@@ -3597,6 +3579,24 @@
     "title": "Anthropic utilise-t-il des traces opt-out pour construire des environnements RL ?",
     "source": "Hacker News",
     "link": "https://news.ycombinator.com/item?id=51050528",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-27T08:07:44+01:00",
+    "mode": "morning",
+    "short_id": "c342217317",
+    "title": "Les chatbots IA abandonnent des conseils médicaux sûrs face à la résistance",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-27T08:07:44+01:00",
+    "mode": "morning",
+    "short_id": "61370bd397",
+    "title": "Des hackers nord-coréens utilisent l'IA pour voler des cryptomonnaies",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
     "importance": 3
   }
 ]
