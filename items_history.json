@@ -2,24 +2,6 @@
   {
     "date": "2026-11-03T08:07:55+01:00",
     "mode": "morning",
-    "short_id": "0db7b6f459",
-    "title": "Anthropic dépense plus pour l'IA que pour les salaires des employés",
-    "source": "Hacker News",
-    "link": "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-03T08:07:55+01:00",
-    "mode": "morning",
-    "short_id": "0d29709038",
-    "title": "OpenAI prépare un sprint de sécurité pour renforcer ses systèmes",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "importance": 3
-  },
-  {
-    "date": "2026-11-03T08:07:55+01:00",
-    "mode": "morning",
     "short_id": "945f879ef3",
     "title": "Dan Driscoll rejoint OpenAI pour moderniser la sécurité nationale",
     "source": "OpenAI",
@@ -3598,5 +3580,23 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
     "importance": 3
+  },
+  {
+    "date": "2026-12-27T19:07:44+01:00",
+    "mode": "evening",
+    "short_id": "626a9cf1fa",
+    "title": "Google DeepMind renforce la sécurité de Gemini contre la cryptanalyse",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-27T19:07:44+01:00",
+    "mode": "evening",
+    "short_id": "c35754e170",
+    "title": "Plus de 50 entreprises en Chine touchées par des cyberattaques assistées par IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+    "importance": 4
   }
 ]
