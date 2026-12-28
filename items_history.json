@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-11-03T19:07:50+01:00",
-    "mode": "evening",
-    "short_id": "8d86676710",
-    "title": "StateBench : Évaluation du suivi d'état dans les documents longs",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/allenai/statebench",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-03T19:07:50+01:00",
-    "mode": "evening",
-    "short_id": "63945bc794",
-    "title": "CWE-bench v2 : Plus de couverture et de transparence",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/cwe-bench",
-    "importance": 4
-  },
-  {
     "date": "2026-11-04T08:07:52+01:00",
     "mode": "morning",
     "short_id": "34e7d62615",
@@ -3598,5 +3580,23 @@
     "source": "Hacker News",
     "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
     "importance": 3
+  },
+  {
+    "date": "2026-12-28T19:08:08+01:00",
+    "mode": "evening",
+    "short_id": "cff45173d5",
+    "title": "Trump laisse passer une loi sur le contrôle des exportations d'IA vers la Chine",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-28T19:08:08+01:00",
+    "mode": "evening",
+    "short_id": "9cddf240f6",
+    "title": "Pangram, la startup de détection d'IA, divise le monde littéraire",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "importance": 4
   }
 ]
