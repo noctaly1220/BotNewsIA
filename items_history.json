@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-11-03T08:07:55+01:00",
-    "mode": "morning",
-    "short_id": "945f879ef3",
-    "title": "Dan Driscoll rejoint OpenAI pour moderniser la sécurité nationale",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/dan-driscoll-joins-openai",
-    "importance": 3
-  },
-  {
-    "date": "2026-11-03T19:07:50+01:00",
-    "mode": "evening",
-    "short_id": "23c4f13036",
-    "title": "Google Antigravity : Accélération de la découverte de médicaments",
-    "source": "Google DeepMind",
-    "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity",
-    "importance": 4
-  },
-  {
     "date": "2026-11-03T19:07:50+01:00",
     "mode": "evening",
     "short_id": "8d86676710",
@@ -3598,5 +3580,23 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
     "importance": 4
+  },
+  {
+    "date": "2026-12-28T08:07:53+01:00",
+    "mode": "morning",
+    "short_id": "20ffc8394e",
+    "title": "Google renforce Gemini pour protéger la cryptographie",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-28T08:07:53+01:00",
+    "mode": "morning",
+    "short_id": "7bba698e06",
+    "title": "Un ingénieur d'Anthropic propose des pouvoirs létaux pour Claude",
+    "source": "Hacker News",
+    "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "importance": 3
   }
 ]
