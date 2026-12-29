@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-11-04T19:07:52+01:00",
-    "mode": "evening",
-    "short_id": "1be4fdd8e6",
-    "title": "OpenAI acquiert Pierre Computer Company pour Codex",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/openai-to-acquire-pierre",
-    "importance": 5
-  },
-  {
-    "date": "2026-11-04T19:07:52+01:00",
-    "mode": "evening",
-    "short_id": "32d4e91d24",
-    "title": "Dharma Field Extractor : documents en JSON structuré",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-04T19:07:52+01:00",
-    "mode": "evening",
-    "short_id": "a3433e936d",
-    "title": "Daybreak Red disponible sur AWS GovCloud pour la cybersécurité",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/daybreak-red-aws-govcloud",
-    "importance": 4
-  },
-  {
     "date": "2026-11-05T08:08:06+01:00",
     "mode": "morning",
     "short_id": "295354ff42",
@@ -3598,5 +3571,32 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
     "importance": 3
+  },
+  {
+    "date": "2026-12-29T19:08:12+01:00",
+    "mode": "evening",
+    "short_id": "e69ef195ac",
+    "title": "Google dévoile de nouveaux modèles IA : Gemini Helium et Titanium",
+    "source": "Google AI Blog",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-29T19:08:12+01:00",
+    "mode": "evening",
+    "short_id": "a086fe2d2e",
+    "title": "Google victime d'une intrusion : code Gemini 4 copié",
+    "source": "Hacker News",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-29T19:08:12+01:00",
+    "mode": "evening",
+    "short_id": "5f7be6b405",
+    "title": "Anthropic retire un module de Claude jugé intrusif",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "importance": 4
   }
 ]
