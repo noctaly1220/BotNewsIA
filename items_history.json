@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-11-05T19:07:48+01:00",
-    "mode": "evening",
-    "short_id": "1750855042",
-    "title": "Gemini Omni 1.2 Flash : vidéos rapides et économiques jusqu'à 15 secondes",
-    "source": "Google DeepMind",
-    "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips",
-    "importance": 5
-  },
-  {
-    "date": "2026-11-05T19:07:48+01:00",
-    "mode": "evening",
-    "short_id": "25fa4dd18e",
-    "title": "OpenAI établit un nouveau standard pour une IA responsable",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-05T19:07:48+01:00",
-    "mode": "evening",
-    "short_id": "c65c7708e9",
-    "title": "Phonon TTS : discours de haute qualité sur appareil",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/phonon-tts",
-    "importance": 4
-  },
-  {
     "date": "2026-11-06T08:08:11+01:00",
     "mode": "morning",
     "short_id": "14e90e72d3",
@@ -3598,5 +3571,32 @@
     "source": "Hacker News",
     "link": "https://github.com/colombo-77/trapman",
     "importance": 3
+  },
+  {
+    "date": "2026-12-30T19:08:06+01:00",
+    "mode": "evening",
+    "short_id": "8fc32d8966",
+    "title": "Enquête du FBI sur le vol de code des modèles Gemini AI de Google",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "importance": 5
+  },
+  {
+    "date": "2026-12-30T19:08:06+01:00",
+    "mode": "evening",
+    "short_id": "d59403fd4f",
+    "title": "Nvidia pourrait devenir un concurrent pour les neoclouds qu'il a financés",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-30T19:08:06+01:00",
+    "mode": "evening",
+    "short_id": "307960b2b7",
+    "title": "Le responsable IA de Meta a des opinions divergentes sur l'impact de l'IA",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "importance": 4
   }
 ]
