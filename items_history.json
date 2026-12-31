@@ -2,33 +2,6 @@
   {
     "date": "2026-11-06T08:08:11+01:00",
     "mode": "morning",
-    "short_id": "14e90e72d3",
-    "title": "GPT-6 Cyber : Avancée dans la cybersécurité avec des agents alignés",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/introducing-gpt-6-cyber",
-    "importance": 5
-  },
-  {
-    "date": "2026-11-06T08:08:11+01:00",
-    "mode": "morning",
-    "short_id": "db9792e954",
-    "title": "Merge intègre la technologie OpenAI pour des outils d'entreprise",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/merge-builds-with-openai",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-06T08:08:11+01:00",
-    "mode": "morning",
-    "short_id": "485654c1f9",
-    "title": "Gemini Omni 1.2 Flash : Vidéos rapides et économiques",
-    "source": "Google AI Blog",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-06T08:08:11+01:00",
-    "mode": "morning",
     "short_id": "2165b65a40",
     "title": "Perplexity lance des agents AI pour le travail",
     "source": "The Verge AI",
@@ -3598,5 +3571,32 @@
     "source": "TechCrunch AI",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
     "importance": 4
+  },
+  {
+    "date": "2026-12-31T08:08:04+01:00",
+    "mode": "morning",
+    "short_id": "52f4c58fbc",
+    "title": "La licence MIT + No Claude atteint 25 000 étoiles sur GitHub en 10 jours",
+    "source": "Hacker News",
+    "link": "https://thenewstack.io/no-claude-license-mitnc",
+    "importance": 4
+  },
+  {
+    "date": "2026-12-31T08:08:04+01:00",
+    "mode": "morning",
+    "short_id": "45196804f9",
+    "title": "SpaceX utilise l'IA d'Anthropic pour entraîner Grok",
+    "source": "Hacker News",
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "importance": 3
+  },
+  {
+    "date": "2026-12-31T08:08:04+01:00",
+    "mode": "morning",
+    "short_id": "0663f045dc",
+    "title": "2026, l'année des désastres de sécurité liés à l'IA",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "importance": 3
   }
 ]
