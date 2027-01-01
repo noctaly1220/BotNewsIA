@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-11-06T19:08:00+01:00",
-    "mode": "evening",
-    "short_id": "bbd492caba",
-    "title": "Cult.fit optimise ses opérations avec Codex",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/cultfit-builds-with-codex",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-06T19:08:00+01:00",
-    "mode": "evening",
-    "short_id": "13e4c95dcb",
-    "title": "L'anglais égyptien et nigérian rejoint le Open ASR Leaderboard",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-07T08:08:06+01:00",
-    "mode": "morning",
-    "short_id": "6c7191a9da",
-    "title": "OpenAI atteint une valorisation de 1,25 trillion de dollars",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-    "importance": 5
-  },
-  {
-    "date": "2026-11-07T08:08:06+01:00",
-    "mode": "morning",
-    "short_id": "5f721228af",
-    "title": "BioBasicsBench évalue l'interprétation des données expérimentales par l'IA",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-07T08:08:06+01:00",
-    "mode": "morning",
-    "short_id": "f25b9201ad",
-    "title": "NVIDIA Cosmos 3 ajoute des modèles pour la simulation interactive",
-    "source": "Hugging Face Blog",
-    "link": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-    "importance": 4
-  },
-  {
     "date": "2026-11-07T08:08:06+01:00",
     "mode": "morning",
     "short_id": "d2cf9ea98e",
@@ -3597,6 +3552,51 @@
     "title": "OpenAI perd 13,5 milliards en un trimestre",
     "source": "Hacker News",
     "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-01T08:08:20+01:00",
+    "mode": "morning",
+    "short_id": "d59d8da973",
+    "title": "ChatGPT Desktop envoie des fichiers locaux malgré les paramètres de confidentialité désactivés",
+    "source": "Hacker News",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-01T08:08:20+01:00",
+    "mode": "morning",
+    "short_id": "1ccd002b76",
+    "title": "SpaceX annonce Grok 5, un modèle surpassant les précédents en performance",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-01T08:08:20+01:00",
+    "mode": "morning",
+    "short_id": "045941ad41",
+    "title": "Des modèles low-cost surpassent Claude Opus 5.5 sur des tâches de codage",
+    "source": "Hacker News",
+    "link": "https://pathguided.com/reports/workhorses",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-01T08:08:20+01:00",
+    "mode": "morning",
+    "short_id": "0f4311277f",
+    "title": "Une action en justice contre Anthropic pour violation de la vie privée de Claude Desktop",
+    "source": "Hacker News",
+    "link": "https://www.hallattorneys.com/anthropic",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-01T08:08:20+01:00",
+    "mode": "morning",
+    "short_id": "0a9da09465",
+    "title": "Des IA découvrent des concepts mathématiques nouveaux, même des experts sont perplexes",
+    "source": "TechCrunch AI",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
     "importance": 4
   }
 ]
