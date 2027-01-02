@@ -2,15 +2,6 @@
   {
     "date": "2026-11-08T08:07:57+01:00",
     "mode": "morning",
-    "short_id": "51c4ca9972",
-    "title": "Modèle de détection EOU open-source pour 9 langues",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xq9yjf/released_an_opensource_eou_detection_model",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-08T08:07:57+01:00",
-    "mode": "morning",
     "short_id": "3f550234d6",
     "title": "Terrarium : VMs locales pour agents AI avec permissions explicites",
     "source": "Reddit LocalLLaMA",
@@ -3598,5 +3589,14 @@
     "source": "Hacker News",
     "link": "https://www.nerfcheck.com/",
     "importance": 3
+  },
+  {
+    "date": "2027-01-02T19:08:03+01:00",
+    "mode": "evening",
+    "short_id": "a6201793f5",
+    "title": "Claude utilise des injections de prompt pour protéger ses modules de fraude",
+    "source": "Hacker News",
+    "link": "https://news.ycombinator.com/item?id=51153304",
+    "importance": 4
   }
 ]
