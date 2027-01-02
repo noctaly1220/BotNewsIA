@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-11-07T08:08:06+01:00",
-    "mode": "morning",
-    "short_id": "97dac9d930",
-    "title": "Les dépenses en IA stagnent alors qu'Anthropic se prépare à son IPO",
-    "source": "TechCrunch AI",
-    "link": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-07T18:57:37+01:00",
-    "mode": "evening",
-    "short_id": "a0a44ed09d",
-    "title": "OpenAI s'associe à Hacktron pour tester la sécurité de ses systèmes",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/partnering-with-hacktron",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-07T18:57:37+01:00",
-    "mode": "evening",
-    "short_id": "eecad6fef1",
-    "title": "Anthropic utilise l'IA pour automatiser son développement",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-07T18:57:37+01:00",
-    "mode": "evening",
-    "short_id": "b521172828",
-    "title": "Ventes de puces Nvidia à des entreprises chinoises soulèvent des inquiétudes",
-    "source": "The Verge AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-    "importance": 4
-  },
-  {
-    "date": "2026-11-08T08:07:57+01:00",
-    "mode": "morning",
-    "short_id": "73208cc6d7",
-    "title": "Valet : gérez votre homelab avec des LLM locaux (open source)",
-    "source": "Reddit LocalLLaMA",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xq7qi4/valet_use_local_llms_to_manage_your_homelab_open",
-    "importance": 4
-  },
-  {
     "date": "2026-11-08T08:07:57+01:00",
     "mode": "morning",
     "short_id": "51c4ca9972",
@@ -3598,5 +3553,50 @@
     "source": "The Verge AI",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
     "importance": 4
+  },
+  {
+    "date": "2027-01-02T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "aafb8bd68d",
+    "title": "2026 : L'année des outils en boucle pour les LLMs",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-02T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "866a936d2c",
+    "title": "Plaud annonce une violation de données affectant vos enregistrements",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-02T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "739a2bee42",
+    "title": "Nouvelles lois technologiques de 2027 en vigueur",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "importance": 4
+  },
+  {
+    "date": "2027-01-02T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "0e36a018a7",
+    "title": "Outils pour éviter le verrouillage par un fournisseur d'IA",
+    "source": "Hacker News",
+    "link": "https://news.ycombinator.com/item?id=51147014",
+    "importance": 3
+  },
+  {
+    "date": "2027-01-02T08:07:57+01:00",
+    "mode": "morning",
+    "short_id": "12251556c4",
+    "title": "Gemini 4 Neon subit une baisse de performance",
+    "source": "Hacker News",
+    "link": "https://www.nerfcheck.com/",
+    "importance": 3
   }
 ]
